@@ -1,0 +1,16 @@
+{
+  "name": "xiake-trail-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "description": "霞客 · AI 徒步路线助手",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "generate:routebooks": "node tools/generate-routebooks.js",
+    "generate:tracks": "node tools/generate-tracks.js",
+    "check": "node --check app.js && node --check server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "functions": {
+    "api/ai.js": {
+      "maxDuration": 60
+    },
+    "api/ai/health.js": {
+      "maxDuration": 10
+    }
+  }
+}
